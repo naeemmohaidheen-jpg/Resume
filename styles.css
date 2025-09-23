@@ -1,10 +1,22 @@
+@font-face {
+  font-family: "San Fransisco";
+  src: url("SF-Pro-Display-Regular.otf");
+  font-weight: normal;
+}
+
+* {
+  font-family: "San Fransisco", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+}
+
 body {
   background-color: #0e0d0d;
   border: 12px solid #252525;
   border-radius: 32px;
   margin: 0;
   padding: 20px;
-  color:white;
+  color: white;
 }
 .button {
   display: inline-block;
@@ -15,7 +27,6 @@ body {
   text-decoration: none;
   border-radius: 5px;
   font-weight: bold;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 .button:hover {
@@ -25,38 +36,35 @@ ul li {
   margin-bottom: 10px;
   line-height: 1.5;
   font-size: 20px;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
-
 
 .rightImage {
   float: right;
-  width: 200px;   
-  margin-left: 20px;  
-  border-radius: 10px; 
+  width: 200px;
+  margin-left: 20px;
+  border-radius: 10px;
 }
-p{
+p {
   font-size: 20px;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 .bottomrightImage {
-  position: fixed; 
-  bottom: 40px;     
-  right: 40px;   
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
   width: 300px;
   border-radius: 20px;
-
 }
 body {
-  font-size: 20px; 
+  font-size: 20px;
 }
 .textBox {
-  border: 5px solid #252525; 
-  border-radius: 5px;       
-  padding: 10px;              
-  margin-bottom: 10px;       
-  background-color: #252525;;  
+  border: 5px solid #252525;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #252525;
   margin: 20px 20px 10px 20px;
 }
-
