@@ -1,0 +1,51 @@
+/* Basic Styling for ATM Web App */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #28313b, #485461);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin: 0;
+}
+
+.atm-box {
+  background-color: #1b1b2f;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+h1 {
+  color: #00d1ff;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #00d1ff;
+  color: black;
+  border: none;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #66e3ff;
+}
+
+.hidden {
+  display: none;
+}
